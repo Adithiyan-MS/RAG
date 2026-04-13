@@ -1,0 +1,4 @@
+Models used
+LLM model: meta-llama/Llama-3.1-8B-Instruct:novita
+Embedding model: sentence-transformers/all-MiniLM-L6-v2
+
